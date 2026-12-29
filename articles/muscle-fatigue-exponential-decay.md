@@ -85,3 +85,4 @@ React + TypeScript + Vite、データと認証はSupabase、課金はStripe、�
 ログインなしで全部の画面を触れるデモがあります。自分の記録を入れると、明日どの部位なら鍛えてよさそうかが色で分かります。計算の係数について「この種目はもっと疲れる」などの意見があれば、コメントで教えてもらえると助かります。
 
 https://muscle-fatigue-map.com/?utm_source=zenn&utm_medium=article&utm_content=fatigue-model
+
