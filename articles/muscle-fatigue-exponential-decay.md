@@ -3,7 +3,7 @@ title: "筋トレの疲れを指数減衰で計算して、部位ごとに色で
 emoji: "💪"
 type: "tech"
 topics: ["react", "typescript", "個人開発", "筋トレ", "supabase"]
-published: false
+published: true
 ---
 
 筋トレの記録アプリはたくさんありますが、記録した重量や回数を「今日はどこを休ませるべきか」に変えてくれるものは少ないです。そこで、記録から部位ごとの疲れを計算して、体の図を色で塗り分けるWebアプリ「Muscle Fatigue Map」を作りました。この記事では、その疲れの計算をどう組んだかを書きます。
